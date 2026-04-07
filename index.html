@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Breaking News</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #f4f4f4;
+      text-align: center;
+      padding: 20px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      max-width: 600px;
+      margin: auto;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      background: green;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: darkgreen;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="card" id="page1">
+  <h1>📰 Breaking News</h1>
+  <h2>Article About a Talented Student</h2>
+
+  <p>
+    This is an article about a boy named <b>Sudarshan Dhakal</b>.
+  </p>
+
+  <p>
+    Sudarshan Dhakal, a student of Class 9 from Shree Saraswati Secondary School,
+    has recently gained attention for his outstanding performance.
+  </p>
+
+  <p>
+    He lives in Nepal, Lumbini Province, Gulmi District, Satyawati Municipality Ward No. 5.
+  </p>
+
+  <p>
+    According to sources, Sudarshan has won a special achievement trophy worth
+    <b>Rs. 50,000</b> for his dedication, discipline, and helpful nature.
+  </p>
+
+  <p>
+    Teachers and friends describe him as a hardworking and kind student who always
+    helps others and stays focused on his goals.
+  </p>
+
+  <p>
+    The school administration has congratulated him for bringing pride to the school.
+  </p>
+
+  <br>
+  <button onclick="goToPrize()">🎁 Click Here to Claim Your Prize</button>
+</div>
+
+<div class="card" id="page2" style="display:none;">
+  <h1>🎉 Congratulations!</h1>
+  <p>You are about to receive your prize...</p>
+
+  <button onclick="showFool()">Claim Now</button>
+</div>
+
+<div class="card" id="page3" style="display:none;">
+  <h1>😂 APRIL FOOL!</h1>
+  <p>Got you 😆</p>
+</div>
+
+<script>
+  function goToPrize() {
+    document.getElementById("page1").style.display = "none";
+    document.getElementById("page2").style.display = "block";
+  }
+
+  function showFool() {
+    document.getElementById("page2").style.display = "none";
+    document.getElementById("page3").style.display = "block";
+  }
+</script>
+
+</body>
+</html>
